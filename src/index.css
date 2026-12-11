@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F7F5F0;
+    color: #101C2C;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .container-luxury {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-navy px-6 py-3.5 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:bg-gold hover:text-navy focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 bg-gold px-6 py-3.5 text-sm font-semibold tracking-wide text-navy transition-all duration-300 hover:bg-gold-light focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-navy/25 bg-transparent px-6 py-3.5 text-sm font-medium tracking-wide text-navy transition-all duration-300 hover:border-navy hover:bg-navy hover:text-white focus:outline-none focus:ring-2 focus:ring-navy/30;
+  }
+
+  .input-luxury {
+    @apply w-full border border-stone-line bg-white px-4 py-3 text-sm text-navy placeholder:text-navy/45 transition-colors duration-200 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold;
+  }
+}
